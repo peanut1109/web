@@ -1,0 +1,49 @@
+* {
+  text-align: center;
+}
+
+header, footer { 
+  padding: 50px 50px; 
+  background-color: #f3e8ff; /* 연한 보라색 배경 */
+}
+
+.subtitle { 
+  margin: 0; 
+  color: #666; 
+}
+
+.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  padding: 1%;
+  gap: 30px; 
+}
+
+.card {
+  height: 150px;
+  width: 200px;
+  border-radius: 16px;
+  background: linear-gradient(#ff7ab6, #7a67ff);
+    
+  color: #fff;
+  font-size: 48px;
+  font-weight: 700;
+  
+  display: flex; 
+  align-items: center;
+  justify-content: center;
+}
+
+#A {
+  background-image: url('https://cdn.travie.com/news/photo/202505/54296_39721_226.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* 보너스: hover */
+.card:hover {
+  transform: translateY(-4px);
+  transition: transform .15s ease;
+}
